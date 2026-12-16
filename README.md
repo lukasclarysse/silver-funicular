@@ -25,3 +25,5 @@ docker exec -it ollama ollama pull qwen2.5:3b
 docker pull lukasclarysse/docufix_group05:latest
 docker run -d --name docufix_group05 --network ollama-net -p 8000:8000 --env-file .env lukasclarysse/docufix_group05:latest
 ```
+
+the app will be available at `http://localhost:8000/`
