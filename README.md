@@ -14,6 +14,7 @@ choose your LLM_MODEL, below is a list of the models that have been tested and a
 - qwen2.5:3b
 - qwen2.5:7b
 - llama3
+
 pull one of these models
 ```bash
 docker exec -it ollama ollama pull qwen2.5:3b
